@@ -3,7 +3,7 @@
 
 import java.awt.Color;
 
-public class Colors {
+public class BookColors {
     //Book Colors
     public static final Color Red = new Color(221, 175, 167);
     public static final Color Orange = new Color(230, 192, 154);
