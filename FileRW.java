@@ -11,6 +11,7 @@ import java.util.ArrayList;
 
 
 public class FileRW {
+    //Load the file BookList.csv
     public static ArrayList<Book> loadBooks() {
         ArrayList<Book> books = new ArrayList<>();
         File file = new File("BookList.csv");
@@ -25,7 +26,8 @@ public class FileRW {
 
                 String title = parts[0];
                 String author = parts[1];
-                String color = parts[2];
+                String sColor = parts[2];
+                Book.BookColor color = Book.BookColor.valueOf(sColor.toUpperCase());
                 String genre = parts[3];
                 int rating = Integer.parseInt(parts[4]);
 

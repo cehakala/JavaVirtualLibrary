@@ -5,13 +5,13 @@
 import java.util.ArrayList;
 
 public class OrganizeBooks {
-    //Input Order
+    //Sort Input Order
     public static ArrayList<Book> sortInputOrder() {
         ArrayList<Book> books = FileRW.loadBooks();
         return books;
     }
 
-    //Alphabetically by Title
+    //Sort Alphabetically by Title
     public static void sortAlphaTitle(ArrayList<Book> books) {
         for (int i = 0; i < books.size() - 1; i++) {
             for (int j = i + 1; j < books.size(); j++) {
@@ -24,7 +24,7 @@ public class OrganizeBooks {
         }
     }
 
-    //Alphabetically by Author
+    //Sort Alphabetically by Author
     public static void sortAlphaAuthor(ArrayList<Book> books) {
         for (int i = 0; i < books.size() - 1; i++) {
             for (int j = i + 1; j < books.size(); j++) {
@@ -37,7 +37,7 @@ public class OrganizeBooks {
         }
     }
 
-    //Rating (5 to 0)
+    //Sort by Rating (5 to 0)
     public static void sortRating(ArrayList<Book> books) {
         for (int i = 0; i < books.size() - 1; i++) {
             for (int j = i + 1; j < books.size(); j++) {

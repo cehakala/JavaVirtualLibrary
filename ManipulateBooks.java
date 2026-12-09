@@ -1,5 +1,6 @@
 //Corrin Hakala
 //Final Project: Adds and removes books from the list
+//Date: Dec 6, 2026
 
 import java.util.ArrayList;
 

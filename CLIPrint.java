@@ -5,7 +5,7 @@
 import java.util.ArrayList;
 
 public class CLIPrint {
-
+    //Print the ArrayList of books 
     public static void printBooks(ArrayList<Book> books) {
         for (Book book : books) {
             System.out.printf("| %30s | %25s | %10s | %12s | %1d |\n", 
@@ -13,7 +13,7 @@ public class CLIPrint {
         }
         System.out.println(); 
     }
-
+    //Print the index with the title
     public static void printIndexed(ArrayList<Book> books) {
         books = OrganizeBooks.sortInputOrder();
         for (int i = 0; i < books.size(); i++ ) {
@@ -22,13 +22,10 @@ public class CLIPrint {
         }
         System.out.println(); 
     }
-    
 
     public static void main(String[] args) {
         ArrayList<Book> books = FileRW.loadBooks();
         printIndexed(books);
-
-
         
     }
 }
